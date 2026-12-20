@@ -722,9 +722,9 @@ html[lang="zh"] .brand {
 /* The privacy stamp sits beside its heading, like a stamp in the corner of a page. */
 .stamped {
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: auto auto;
+  justify-content: start;
   align-items: center;
-  column-gap: 24px;
 }
 .stamped > :not(.stamp) {
   grid-column: 1;
@@ -732,12 +732,21 @@ html[lang="zh"] .brand {
 .stamped .stamp {
   grid-column: 2;
   grid-row: 1 / span 3;
-  margin-top: 0;
+  /* Pressed onto the end of the heading, as a stamp lands on a line of text. */
+  margin: 14px 0 0 -30px;
 }
 @media (max-width: 520px) {
   .stamped .stamp {
     width: 124px;
     height: 124px;
     font-size: 11px;
+  }
+}
+@media (min-width: 861px) {
+  #privacy .split {
+    grid-template-columns: auto 1fr;
+  }
+  .stamped h2 {
+    white-space: nowrap;
   }
 }
