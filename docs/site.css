@@ -706,3 +706,38 @@ th {
     max-width: 30em;
   }
 }
+
+/* Chinese: a Chinese typeface first (a Japanese rounded face draws Chinese punctuation and some
+   characters differently), and no tightened tracking, which squeezes full-width punctuation. */
+html[lang="zh"] {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+}
+html[lang="zh"] h1,
+html[lang="zh"] h2,
+html[lang="zh"] h3,
+html[lang="zh"] .brand {
+  letter-spacing: 0;
+}
+
+/* The privacy stamp sits beside its heading, like a stamp in the corner of a page. */
+.stamped {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  column-gap: 24px;
+}
+.stamped > :not(.stamp) {
+  grid-column: 1;
+}
+.stamped .stamp {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  margin-top: 0;
+}
+@media (max-width: 520px) {
+  .stamped .stamp {
+    width: 124px;
+    height: 124px;
+    font-size: 11px;
+  }
+}
