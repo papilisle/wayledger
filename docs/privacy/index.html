@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WayLedger Privacy Policy</title>
+    <meta name="description" content="WayLedger stores your trips, locations and receipts on your device and in your own iCloud, and doesn’t collect any data." />
+    <link rel="canonical" href="https://papilisle.com/wayledger/privacy/" />
+    <link rel="icon" href="../assets/wayledger.webp" />
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+    <meta name="theme-color" content="#fff7e8" />
+    <script>
+      const choice = new URLSearchParams(location.search).get("lang");
+      if (choice === "zh" || (choice !== "en" && navigator.language.startsWith("zh"))) {
+        document.documentElement.lang = "zh";
+        document.title = "差旅小记隐私政策";
+        document.querySelector('meta[name="description"]').content = "差旅小记把行程、位置和小票保存在你的设备和你自己的 iCloud 里，不收集任何数据。";
+      }
+      // The studio's shared theme preference, resolved before the first paint.
+      const themeKey = "papilisle.theme";
+      const systemTheme = matchMedia("(prefers-color-scheme: dark)");
+      let preference;
+      try {
+        preference = localStorage.getItem(themeKey);
+      } catch {
+        // Storage is optional. A choice made on this page still applies to it.
+      }
+      function applyPalette() {
+        const dark = preference === "dark" || (preference !== "light" && systemTheme.matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+        document.querySelector('meta[name="theme-color"]').content = dark ? "#0f1a30" : "#fff7e8";
+        return dark;
+      }
+      applyPalette();
+    </script>
+    <link rel="stylesheet" href="../site.css?v=1" />
+    <script defer src="../site.js?v=1"></script>
+  </head>
+  <body id="top">
+    <header class="wrap">
+      <a class="brand" href="../"><img src="../assets/wayledger.webp" width="46" height="46" alt="" /><span>WayLedger</span></a>
+      <nav>
+        <a href="../#features"><span lang="en">Features</span><span lang="zh">功能</span></a>
+        <a href="../#privacy"><span lang="en">Privacy</span><span lang="zh">隐私</span></a>
+        <a href="../#support"><span lang="en">Support</span><span lang="zh">支持</span></a>
+      </nav>
+      <div class="language">
+        <a href="?lang=zh" hreflang="zh" lang="en">中文</a>
+        <a href="?lang=en" hreflang="en" lang="zh">English</a>
+      </div>
+      <button type="button" id="theme" hidden>
+        <span class="sr-only" lang="zh">深色模式</span><span class="sr-only" lang="en">Dark mode</span>
+        <svg class="day" aria-hidden="true" viewBox="0 0 32 32"><path d="M20 3Q12 10 18 18Q23 23 29 20A13 13 0 1 1 20 3Z" fill="#bfd3ff" stroke="#1e2b45" stroke-width="2" stroke-linejoin="round" /></svg>
+        <svg class="night" aria-hidden="true" viewBox="0 0 32 32"><path d="M16 2v4m0 20v4M2 16h4m20 0h4M6 6l3 3m14 14 3 3M6 26l3-3M23 9l3-3" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" /><circle cx="16" cy="16" r="7" fill="#fbbf24" /></svg>
+      </button>
+      <a class="studio" lang="zh" href="/?lang=zh" aria-label="返回蝶屿工作室" title="返回蝶屿工作室"><img src="../assets/butterfly.png" width="30" height="30" alt="" /></a>
+      <a class="studio" lang="en" href="/?lang=en" aria-label="Back to Papilisle Studio" title="Back to Papilisle Studio"><img src="../assets/butterfly.png" width="30" height="30" alt="" /></a>
+    </header>
+    <main class="wrap policy">
+      <article lang="en" id="english">
+<h1>WayLedger Privacy Policy</h1>
+<p class="meta">Updated December 20, 2026 · Papilisle</p>
+<p class="summary"><strong>WayLedger doesn’t collect any data.</strong> There is no account, advertising, tracking or analytics, and we run no server for the app. Your trips, locations and receipts are stored on your device, and in your own iCloud if you turn on backup or sync. We never receive them.</p>
+<h2>Location</h2>
+<p>WayLedger’s main job is to note the city you are in each day. If you allow location access, it uses low-power approximate location. It does not request precise GPS positioning and does not record routes. With “Always” access it uses the system’s significant-change service, so iOS wakes the app only when the device has moved a long way, and nothing is recorded more often than once an hour. Stored coordinates are rounded to roughly one kilometre.</p>
+<p>To turn coordinates into a city name, WayLedger uses Apple’s geocoding service, which receives the coordinates under Apple’s privacy policy. Location records stay on your device and are never sent to us. Location access is optional: you can choose “While Using”, or enter days and trips by hand, and change or withdraw access at any time in Settings.</p>
+<h2>Photos and camera</h2>
+<p>If you use photo backfill and allow photo access, WayLedger reads only the date and approximate place of the photos on your device to suggest past trips. It doesn’t upload photos or keep copies of them.</p>
+<p>The camera is used only when you photograph a receipt. Receipts you photograph, pick or share into the app are copied into the app’s own storage so the original stays with its record.</p>
+<h2>Receipts and on-device reading</h2>
+<p>Text in receipts, hotel folios and booking screenshots is read with Apple’s Vision framework and PDFKit on your device. Nothing is sent elsewhere for recognition.</p>
+<h2>iCloud backup and sync</h2>
+<p>If you turn on iCloud Backup or iCloud Sync, your records and receipt originals are stored in the app’s folder in <strong>your own iCloud account</strong>. Apple stores them under its privacy policy. We have no access to your iCloud. Turn either off at any time in the app’s Settings, and remove the stored files from iCloud storage settings.</p>
+<h2>Exchange rates</h2>
+<p>To estimate a foreign amount in your home currency, the app asks a public rate service, Frankfurter (api.frankfurter.dev), for the rate between two currencies on a given day. The request contains only the date and the currency codes. It never contains amounts, receipts or anything that identifies you. Like any web request, it reveals your IP address to that service.</p>
+<h2>Maps and links</h2>
+<p>Maps in the app are drawn by Apple Maps, which loads map data for the area shown under Apple’s privacy policy. If you tap the search link on a flight or the map link on a hotel, that flight number or hotel name is opened in your browser or map app, and that service’s privacy policy applies.</p>
+<h2>Notifications</h2>
+<p>Reminders are local notifications scheduled on your device. WayLedger doesn’t use push notification servers.</p>
+<h2>App lock</h2>
+<p>If you turn on app lock, iOS checks your Face ID or device passcode. WayLedger receives only whether the check succeeded.</p>
+<h2>Your data on this device</h2>
+<p>Trips, day records, receipts, rules and settings are stored in the app’s storage on your device. Depending on your device settings, iOS may include app data in your device backups. You can export all your data, delete receipt photos or delete everything in the app’s Settings. Deleting the app deletes the data on that device.</p>
+<h2>Purchases and subscriptions</h2>
+<p>WayLedger is free to download. WayLedger Pro unlocks more features through in-app purchases handled by Apple. We never receive your payment details or Apple Account information. The app uses the product and transaction information provided by StoreKit on your device to show prices and unlock or restore Pro.</p>
+<table><thead><tr><th>Plan</th><th>Length</th><th>US price</th></tr></thead><tbody>
+<tr><td>WayLedger Pro Monthly</td><td>1 month, auto-renewing</td><td>US$0.99 per month</td></tr>
+<tr><td>WayLedger Pro Yearly</td><td>1 year, auto-renewing</td><td>US$9.99 per year</td></tr>
+<tr><td>WayLedger Pro Lifetime</td><td>One-time purchase, no renewal</td><td>US$19.99</td></tr>
+</tbody></table>
+<ul>
+<li>Prices in other regions are shown in the App Store in your local currency before you buy.</li>
+<li>Eligible customers can try the monthly or yearly plan free for 7 days. The trial is offered once per subscription group, so switching plans doesn’t start a new one.</li>
+<li>Payment is charged to your Apple Account when you confirm the purchase, or at the end of the free trial.</li>
+<li>Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the period ends.</li>
+<li>Manage or cancel subscriptions in <strong>Settings → [your name] → Subscriptions</strong> on your device, or from <strong>Manage Subscription</strong> in WayLedger.</li>
+<li>Restore earlier purchases with <strong>Restore Purchases</strong> in the app.</li>
+</ul>
+<p>Use of the app is governed by Apple’s <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard End User License Agreement</a>.</p>
+<h2>Feedback</h2>
+<p>Send Feedback in Settings prepares an email or a GitHub issue with your message and your app and system versions. You can also attach a debug package. It is built on your device, you choose what goes into it, and WayLedger never uploads it by itself.</p>
+<p>If you email us, we receive your email address and whatever you include, and use them only to respond. Messages stay in our support inbox until deleted, and you can ask us to delete them. <a href="https://github.com/papilisle/wayledger/issues">GitHub issues</a> are public, so leave out personal details, locations and receipts.</p>
+<h2>Other services</h2>
+<p>WayLedger has no third-party advertising, analytics or tracking SDKs. Apple, the exchange-rate service, your email provider and the apps you share with handle data under their own privacy policies.</p>
+<h2>Children</h2>
+<p>WayLedger doesn’t collect personal information from anyone, including children.</p>
+<h2>Not tax or legal advice</h2>
+<p>WayLedger organizes facts about your travel. Day counts and rules are aids, and they do not replace advice from a professional or the official source.</p>
+<h2>Changes to this policy</h2>
+<p>If this policy changes, we’ll update this page and the date above. Significant changes will also be noted in the app’s release notes.</p>
+<h2>Contact</h2>
+<p>For privacy questions or requests, email <a href="mailto:papilisle@gmail.com">papilisle@gmail.com</a>.</p>
+      </article>
+      <article lang="zh" id="zh">
+<h1>差旅小记隐私政策</h1>
+<p class="meta">更新于 2026 年 12 月 20 日 · Papilisle 蝶屿</p>
+<p class="summary"><strong>差旅小记不收集任何数据。</strong>无需注册账号，没有广告、追踪或统计分析，我们也没有为这个应用运行任何服务器。行程、位置和小票保存在你的设备上；开启备份或同步后，保存在你自己的 iCloud 里。我们不会收到这些内容。</p>
+<h2>位置</h2>
+<p>差旅小记的主要功能是记下你每天所在的城市。如果你允许访问位置，它使用低功耗的粗略定位，不请求 GPS 精确定位，也不记录轨迹。选择“始终”时，它使用系统的“显著位置变化”服务：只有设备移动了较远距离，iOS 才会唤醒应用，而且每小时最多记录一次。保存的坐标会取整到约一公里。</p>
+<p>把坐标换成城市名时，差旅小记使用 Apple 的地理编码服务，坐标由 Apple 按其隐私政策处理。位置记录保存在你的设备上，不会发送给我们。定位是可选的：你可以选择“使用期间”，或者完全手动填写每天和行程，也可以随时在“设置”中修改或收回权限。</p>
+<h2>照片和相机</h2>
+<p>如果你使用相册回溯并允许访问照片，差旅小记只在本机读取照片的拍摄日期和大致地点，用来提示过去的行程。它不会上传照片，也不会另存照片副本。</p>
+<p>只有在你拍摄小票时才会使用相机。你拍摄、选择或分享进来的小票会复制到应用自己的存储中，让原件和记录保存在一起。</p>
+<h2>小票与本机识别</h2>
+<p>小票、酒店水单和订单截图中的文字，使用 Apple Vision 框架和 PDFKit 在本机识别，不会发送到其他地方进行识别。</p>
+<h2>iCloud 备份与同步</h2>
+<p>开启 iCloud 备份或 iCloud 同步后，你的记录和小票原件会保存在<strong>你自己 iCloud 账户</strong>中属于本应用的文件夹里，由 Apple 按其隐私政策保存。我们无法访问你的 iCloud。你可以随时在应用的“设置”中关闭，并在 iCloud 储存空间设置中删除已保存的文件。</p>
+<h2>汇率</h2>
+<p>估算外币金额折合本币时，应用会向公开的汇率服务 Frankfurter（api.frankfurter.dev）查询某一天两种货币之间的汇率。请求中只有日期和币种代码，不含金额、小票或任何能识别你的信息。和所有网络请求一样，该服务能看到你的 IP 地址。</p>
+<h2>地图和链接</h2>
+<p>应用内的地图由 Apple 地图绘制，Apple 会按其隐私政策加载所显示区域的地图数据。如果你点击航班的搜索链接或酒店的地图链接，航班号或酒店名称会在浏览器或地图应用中打开，适用该服务的隐私政策。</p>
+<h2>通知</h2>
+<p>提醒是在你的设备上安排的本地通知。差旅小记不使用推送通知服务器。</p>
+<h2>应用锁</h2>
+<p>开启应用锁后，由 iOS 验证面容 ID 或设备密码。差旅小记只接收验证是否通过。</p>
+<h2>本机上的数据</h2>
+<p>行程、每日记录、小票、规则和设置保存在本机的应用存储中。根据你的设备设置，iOS 可能会在设备备份中包含应用数据。你可以在应用的“设置”中导出全部数据、删除小票照片或删除全部数据。删除应用会删除该设备上的数据。</p>
+<h2>购买与订阅</h2>
+<p>差旅小记可免费下载。差旅小记 Pro 通过 Apple 处理的 App 内购买解锁更多功能。我们不会收到你的付款信息或 Apple 账户信息。应用使用 StoreKit 在本机提供的商品和交易信息显示价格、解锁或恢复 Pro。</p>
+<table><thead><tr><th>方案</th><th>期限</th><th>美区价格</th></tr></thead><tbody>
+<tr><td>差旅小记 Pro 月付</td><td>1 个月，自动续订</td><td>每月 US$0.99</td></tr>
+<tr><td>差旅小记 Pro 年付</td><td>1 年，自动续订</td><td>每年 US$9.99</td></tr>
+<tr><td>差旅小记 Pro 终身</td><td>一次性购买，不续订</td><td>US$19.99</td></tr>
+</tbody></table>
+<ul>
+<li>其他地区的价格以购买前 App Store 显示的当地货币价格为准。</li>
+<li>符合资格的用户可免费试用月付或年付方案 7 天。同一订阅组只提供一次试用，切换方案不会重新获得试用。</li>
+<li>确认购买时，或免费试用结束时，费用从你的 Apple 账户扣除。</li>
+<li>除非在当前周期结束前至少 24 小时取消，订阅会自动续订。续订费用在当前周期结束前 24 小时内扣除。</li>
+<li>你可以在设备的<strong>“设置 → [你的姓名] → 订阅”</strong>中，或在差旅小记的<strong>“管理订阅”</strong>中管理或取消订阅。</li>
+<li>在应用内点“恢复购买”即可恢复以前的购买。</li>
+</ul>
+<p>应用的使用受 Apple <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">标准最终用户许可协议</a>约束。</p>
+<h2>反馈</h2>
+<p>“设置”中的“发送反馈”会准备一封邮件或一个 GitHub 问题，其中包含你写的内容以及应用和系统版本。你还可以附上调试包。调试包在本机生成，包含哪些内容由你选择，差旅小记不会自行上传。</p>
+<p>如果你给我们发邮件，我们会收到你的邮箱地址和你写的内容，仅用于回复。邮件保留在支持邮箱中直至删除，你可以要求我们删除。<a href="https://github.com/papilisle/wayledger/issues">GitHub 上的问题</a>是公开的，请勿附上个人信息、位置或小票。</p>
+<h2>其他服务</h2>
+<p>差旅小记不含第三方广告、统计分析或追踪 SDK。Apple、汇率服务、你的邮件服务商以及你分享到的应用，各自按其隐私政策处理数据。</p>
+<h2>儿童</h2>
+<p>差旅小记不收集任何人的个人信息，包括儿童。</p>
+<h2>不构成税务或法律建议</h2>
+<p>差旅小记整理的是你的出行事实。天数统计和规则只是辅助，不能代替专业人士的意见或官方出处。</p>
+<h2>政策变更</h2>
+<p>本政策如有变更，我们会更新本页面和上方日期。重大变更还会在应用的更新说明中注明。</p>
+<h2>联系我们</h2>
+<p>如有隐私方面的问题或请求，请发邮件至 <a href="mailto:papilisle@gmail.com">papilisle@gmail.com</a>。</p>
+      </article>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="../"><img src="../assets/wayledger.webp" width="32" height="32" alt="" /><span>WayLedger</span></a>
+      <div class="links">
+        <a href="../privacy/"><span lang="en">Privacy policy</span><span lang="zh">隐私政策</span></a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"><span lang="en">Terms of use</span><span lang="zh">使用条款</span> ↗</a>
+        <a class="studio" lang="zh" href="/?lang=zh" aria-label="© 2026 Papilisle · 返回蝶屿工作室" title="返回蝶屿工作室"><img src="../assets/butterfly.png" width="24" height="24" alt="" />© 2026 Papilisle</a>
+        <a class="studio" lang="en" href="/?lang=en" aria-label="© 2026 Papilisle · Back to Papilisle Studio" title="Back to Papilisle Studio"><img src="../assets/butterfly.png" width="24" height="24" alt="" />© 2026 Papilisle</a>
+      </div>
+    </footer>
+  </body>
+</html>

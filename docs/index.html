@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WayLedger by Papilisle — Trips, receipts and day counts that log themselves</title>
+    <meta name="description" content="WayLedger for iPhone and iPad notes the city you are in each day, reads receipts on your device, and counts your days in every state and country." />
+    <link rel="canonical" href="https://papilisle.com/wayledger/" />
+    <link rel="icon" href="assets/wayledger.webp" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <meta name="theme-color" content="#fff7e8" />
+    <script>
+      const choice = new URLSearchParams(location.search).get("lang");
+      if (choice === "zh" || (choice !== "en" && navigator.language.startsWith("zh"))) {
+        document.documentElement.lang = "zh";
+        document.title = "差旅小记 WayLedger — 自动记行程、小票和停留天数";
+        document.querySelector('meta[name="description"]').content = "差旅小记每天记下你所在的城市，在本机读出小票内容，并统计你在每个国家和地区停留了多少天。支持 iPhone 和 iPad。";
+      }
+      // The studio's shared theme preference, resolved before the first paint.
+      const themeKey = "papilisle.theme";
+      const systemTheme = matchMedia("(prefers-color-scheme: dark)");
+      let preference;
+      try {
+        preference = localStorage.getItem(themeKey);
+      } catch {
+        // Storage is optional. A choice made on this page still applies to it.
+      }
+      function applyPalette() {
+        const dark = preference === "dark" || (preference !== "light" && systemTheme.matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+        document.querySelector('meta[name="theme-color"]').content = dark ? "#0f1a30" : "#fff7e8";
+        return dark;
+      }
+      applyPalette();
+    </script>
+    <link rel="stylesheet" href="site.css?v=1" />
+    <script defer src="site.js?v=1"></script>
+  </head>
+  <body id="top">
+    <header class="wrap">
+      <a class="brand" href="#top"><img src="assets/wayledger.webp" width="46" height="46" alt="" /><span>WayLedger</span></a>
+      <nav>
+        <a href="#features"><span lang="en">Features</span><span lang="zh">功能</span></a>
+        <a href="#privacy"><span lang="en">Privacy</span><span lang="zh">隐私</span></a>
+        <a href="#support"><span lang="en">Support</span><span lang="zh">支持</span></a>
+      </nav>
+      <div class="language">
+        <a href="?lang=zh" hreflang="zh" lang="en">中文</a>
+        <a href="?lang=en" hreflang="en" lang="zh">English</a>
+      </div>
+      <button type="button" id="theme" hidden>
+        <span class="sr-only" lang="zh">深色模式</span><span class="sr-only" lang="en">Dark mode</span>
+        <svg class="day" aria-hidden="true" viewBox="0 0 32 32"><path d="M20 3Q12 10 18 18Q23 23 29 20A13 13 0 1 1 20 3Z" fill="#bfd3ff" stroke="#1e2b45" stroke-width="2" stroke-linejoin="round" /></svg>
+        <svg class="night" aria-hidden="true" viewBox="0 0 32 32"><path d="M16 2v4m0 20v4M2 16h4m20 0h4M6 6l3 3m14 14 3 3M6 26l3-3M23 9l3-3" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" /><circle cx="16" cy="16" r="7" fill="#fbbf24" /></svg>
+      </button>
+      <a class="studio" lang="zh" href="/?lang=zh" aria-label="返回蝶屿工作室" title="返回蝶屿工作室"><img src="assets/butterfly.png" width="30" height="30" alt="" /></a>
+      <a class="studio" lang="en" href="/?lang=en" aria-label="Back to Papilisle Studio" title="Back to Papilisle Studio"><img src="assets/butterfly.png" width="30" height="30" alt="" /></a>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="wrap stage">
+          <div class="intro">
+            <p class="code kicker"><span lang="en">Travel log &amp; expense records</span><span lang="zh">差旅小记 · 行程与报销记录</span></p>
+            <h1><span lang="en">You travel.<br /><em>We keep the records.</em></span><span lang="zh">你只管出发，<br /><em>记录交给我。</em></span></h1>
+            <p class="lead" lang="en">WayLedger notes the city you are in each day, reads your receipts on the device, and counts your days in every state and country. Expense reports and tax-day questions take minutes.</p>
+<p class="lead" lang="zh">差旅小记每天记下你所在的城市，在本机读出小票，并统计你在每个国家、每个州停留的天数。做报销、数天数，几分钟就够。</p>
+            <a class="action" href="#features"><span lang="en">View screenshots</span><span lang="zh">查看应用截图</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7" /></svg>
+            </a>
+            <p class="release"><span lang="en">iPhone and iPad · iOS 16.4 or later · No account needed</span><span lang="zh">支持 iPhone 和 iPad · iOS 16.4 或更高版本 · 无需注册</span></p>
+            <div class="pass" aria-hidden="true">
+              <div>
+                <small class="code"><span lang="en">Sample trip · 6 days</span><span lang="zh">示例行程 · 6 天</span></small>
+                <div class="route">SEA <i></i> SFO</div>
+                <small><span lang="en">3 work days · 1 personal · 2 in transit</span><span lang="zh">3 天工作 · 1 天个人 · 2 天在途</span></small>
+              </div>
+              <div class="stub">
+                <small class="code"><span lang="en">12 receipts</span><span lang="zh">12 张小票</span></small>
+                <b>$1,286.40</b>
+              </div>
+            </div>
+          </div>
+          <div class="phones">
+            <svg class="route-art" viewBox="0 0 620 560" aria-hidden="true">
+              <path d="M34 452Q20 30 300 22T566 26" stroke-dasharray="4 16" />
+              <circle cx="34" cy="466" r="13" fill="var(--card)" />
+              <circle cx="586" cy="28" r="20" fill="var(--amber)" />
+            </svg>
+            <a class="shot first" lang="en" href="assets/screens/en-timeline.webp" aria-label="Enlarge: A year calendar coloured by work, personal and travel days"><img src="assets/screens/en-timeline.webp" alt="A year calendar coloured by work, personal and travel days" width="880" height="1912" fetchpriority="high" /></a>
+<a class="shot first" lang="zh" href="assets/screens/zh-timeline.webp" aria-label="放大查看：按工作、个人和在途着色的全年日历"><img src="assets/screens/zh-timeline.webp" alt="按工作、个人和在途着色的全年日历" width="880" height="1912" fetchpriority="high" /></a>
+            <a class="shot second" lang="en" href="assets/screens/en-folio.webp" aria-label="Enlarge: A hotel folio split night by night"><img src="assets/screens/en-folio.webp" alt="A hotel folio split night by night" width="880" height="1912" fetchpriority="high" /></a>
+<a class="shot second" lang="zh" href="assets/screens/zh-folio.webp" aria-label="放大查看：按晚拆分的酒店水单"><img src="assets/screens/zh-folio.webp" alt="按晚拆分的酒店水单" width="880" height="1912" fetchpriority="high" /></a>
+          </div>
+        </div>
+      </section>
+      <div class="tear" aria-hidden="true"></div>
+      <div class="sheet">
+      <div class="wrap tour" id="features">
+        <div class="tour-menu">
+          <p class="code kicker"><span lang="en">Features &amp; screenshots</span><span lang="zh">功能与截图</span></p>
+          <div class="topics">
+            <a href="#trips"><span lang="en">Trips</span><span lang="zh">行程</span> ↓</a>
+            <a href="#receipts"><span lang="en">Receipts</span><span lang="zh">小票</span> ↓</a>
+            <a href="#days"><span lang="en">Day counts</span><span lang="zh">停留天数</span> ↓</a>
+            <a href="#reports"><span lang="en">Reports</span><span lang="zh">报告</span> ↓</a>
+            <a href="#advanced"><span lang="en">Advanced</span><span lang="zh">高阶功能</span> ↓</a>
+          </div>
+        </div>
+        <p class="tour-note" lang="en">Tap any screenshot to enlarge it. All screenshots use sample data.</p>
+<p class="tour-note" lang="zh">点开截图查看细节。图中使用的是示例数据。</p>
+<section class="leg" id="trips">
+<p class="code kicker"><span lang="en">01 · Trips</span><span lang="zh">01 · 行程</span></p>
+<h2 lang="en">Your trips log themselves</h2>
+<h2 lang="zh">行程自己记</h2>
+<p lang="en">WayLedger notes the city you are in each day and groups the days away from home into trips. It uses low-power approximate location: no GPS trail and no route history, only the city. Location is optional, and every day can be added or changed by hand.</p>
+<p lang="zh">差旅小记每天记下你所在的城市，把离开常住地的日子归成一次次行程。它用的是低功耗的粗略定位：不用 GPS，不记轨迹，只记城市。定位是可选的，每一天都可以手动添加和修改。</p>
+<div class="gallery">
+<article>
+<a class="shot" lang="en" href="assets/screens/en-timeline.webp" aria-label="Enlarge: A year calendar coloured by work, personal and travel days, with the trips of the year listed below"><img src="assets/screens/en-timeline.webp" alt="A year calendar coloured by work, personal and travel days, with the trips of the year listed below" width="880" height="1912" loading="lazy" /></a>
+<a class="shot" lang="zh" href="assets/screens/zh-timeline.webp" aria-label="放大查看：按工作、个人和在途着色的全年日历，下方列出当年的行程"><img src="assets/screens/zh-timeline.webp" alt="按工作、个人和在途着色的全年日历，下方列出当年的行程" width="880" height="1912" loading="lazy" /></a>
+<div>
+<h3><span lang="en">The whole year at a glance</span><span lang="zh">一年去过哪里，一眼看完</span></h3>
+<p lang="en">Every day is coloured by what it was: work, personal, in transit or still to confirm. Below it, each trip with its dates, route and total.</p>
+<p lang="zh">每一天按性质着色：工作、个人、在途，或还没确认。下面是每次行程的日期、路线和总额。</p>
+</div>
+</article>
+<article>
+<a class="shot" lang="en" href="assets/screens/en-trip.webp" aria-label="Enlarge: Trip details with a Work, Non-work or Personal choice on every day and expenses by category"><img src="assets/screens/en-trip.webp" alt="Trip details with a Work, Non-work or Personal choice on every day and expenses by category" width="880" height="1912" loading="lazy" /></a>
+<a class="shot" lang="zh" href="assets/screens/zh-trip.webp" aria-label="放大查看：行程详情：每天可选工作、非工作或个人，下方是按类别汇总的费用"><img src="assets/screens/zh-trip.webp" alt="行程详情：每天可选工作、非工作或个人，下方是按类别汇总的费用" width="880" height="1912" loading="lazy" /></a>
+<div>
+<h3><span lang="en">Settle each day in one tap</span><span lang="zh">每天点一下就定好</span></h3>
+<p lang="en">Mark a day as work, non-work or personal right on its row. A trip adds up its own flights, hotel, transport and meals.</p>
+<p lang="zh">直接在这一行上选工作、非工作或个人。机票、酒店、交通和餐费，行程自己汇总。</p>
+</div>
+</article>
+</div>
+</section>
+<section class="leg" id="receipts">
+<p class="code kicker"><span lang="en">02 · Receipts</span><span lang="zh">02 · 小票</span></p>
+<h2 lang="en">Receipts without typing</h2>
+<h2 lang="zh">小票不用手填</h2>
+<p lang="en">Photograph a receipt, pick a PDF, or share one from Mail or Files. The merchant, date, amount and currency are read on your device and filled in for you, and the original is kept with the record.</p>
+<p lang="zh">拍一张小票、选一个 PDF，或者从邮件和文件里分享进来。商家、日期、金额和币种在本机识别并自动填好，原件和记录保存在一起。</p>
+<div class="gallery">
+<article>
+<a class="shot" lang="en" href="assets/screens/en-receipts.webp" aria-label="Enlarge: A list of receipts by month, each with its date, its trip and its amount"><img src="assets/screens/en-receipts.webp" alt="A list of receipts by month, each with its date, its trip and its amount" width="880" height="1912" loading="lazy" /></a>
+<a class="shot" lang="zh" href="assets/screens/zh-receipts.webp" aria-label="放大查看：按月排列的小票列表，每张都有日期、所属行程和金额"><img src="assets/screens/zh-receipts.webp" alt="按月排列的小票列表，每张都有日期、所属行程和金额" width="880" height="1912" loading="lazy" /></a>
+<div>
+<h3><span lang="en">Each receipt finds its trip</span><span lang="zh">每张小票自己找到行程</span></h3>
+<p lang="en">A receipt is attached to the trip it belongs to by its date and place. Anything that fits no trip is set aside for you to decide.</p>
+<p lang="zh">小票按日期和地点自动归到对应的行程。归不进任何行程的，单独放着等你决定。</p>
+</div>
+</article>
+<article>
+<a class="shot" lang="en" href="assets/screens/en-folio.webp" aria-label="Enlarge: A three-night hotel folio split by night, with room rate, combined taxes and a flagged minibar charge"><img src="assets/screens/en-folio.webp" alt="A three-night hotel folio split by night, with room rate, combined taxes and a flagged minibar charge" width="880" height="1912" loading="lazy" /></a>
+<a class="shot" lang="zh" href="assets/screens/zh-folio.webp" aria-label="放大查看：三晚酒店水单按晚拆分：房费、合并后的税费，以及被标出的迷你吧消费"><img src="assets/screens/zh-folio.webp" alt="三晚酒店水单按晚拆分：房费、合并后的税费，以及被标出的迷你吧消费" width="880" height="1912" loading="lazy" /></a>
+<div>
+<h3><span lang="en">Hotel folios, night by night</span><span lang="zh">酒店水单，按晚拆开</span></h3>
+<p lang="en">A folio is split into nights with taxes combined, checked against its total, and personal charges such as the minibar are flagged.</p>
+<p lang="zh">水单按晚拆分，税费合并，并与总额核对平账。迷你吧这类个人消费会被标出来。</p>
+</div>
+</article>
+</div>
+</section>
+<section class="leg" id="days">
+<p class="code kicker"><span lang="en">03 · Day counts</span><span lang="zh">03 · 停留天数</span></p>
+<h2 lang="en">Know your day counts before they matter</h2>
+<h2 lang="zh">停留天数，心里有数</h2>
+<p lang="en">If you work across states or countries, the number of days you spent in each one can matter for taxes and visas. WayLedger counts them for you and tells you before you reach a limit. It organizes facts and does not give tax or legal advice.</p>
+<p lang="zh">跨州、跨国工作时，在每个地方待了多少天，可能关系到税务和签证。差旅小记替你数好，并在快到上限前提醒你。它只整理事实，不提供税务或法律建议。</p>
+<div class="gallery">
+<article>
+<a class="shot" lang="en" href="assets/screens/en-insights.webp" aria-label="Enlarge: Days by region for the year, split into work, personal and in-transit days, with reimbursement status below"><img src="assets/screens/en-insights.webp" alt="Days by region for the year, split into work, personal and in-transit days, with reimbursement status below" width="880" height="1912" loading="lazy" /></a>
+<a class="shot" lang="zh" href="assets/screens/zh-insights.webp" aria-label="放大查看：全年各地区的停留天数，分为工作、个人和在途，下方是报销进度"><img src="assets/screens/zh-insights.webp" alt="全年各地区的停留天数，分为工作、个人和在途，下方是报销进度" width="880" height="1912" loading="lazy" /></a>
+<div>
+<h3><span lang="en">Days in every state and country</span><span lang="zh">每个国家、每个州待了几天</span></h3>
+<p lang="en">See stay days and work days for each region, by month, quarter or year, next to what has been reimbursed and what is still pending.</p>
+<p lang="zh">按月、季度或年度查看各地区的停留天数和工作天数，旁边是已报销和待报销的金额。</p>
+</div>
+</article>
+<article>
+<a class="shot" lang="en" href="assets/screens/en-rules.webp" aria-label="Enlarge: Day-count rules with their progress, one exceeded and one safe, and the evidence behind each region"><img src="assets/screens/en-rules.webp" alt="Day-count rules with their progress, one exceeded and one safe, and the evidence behind each region" width="880" height="1912" loading="lazy" /></a>
+<a class="shot" lang="zh" href="assets/screens/zh-rules.webp" aria-label="放大查看：天数规则及其进度，有的已超出、有的安全，下方是各地区的佐证"><img src="assets/screens/zh-rules.webp" alt="天数规则及其进度，有的已超出、有的安全，下方是各地区的佐证" width="880" height="1912" loading="lazy" /></a>
+<div>
+<h3><span lang="en">Rules that warn you early</span><span lang="zh">规则提前预警</span></h3>
+<p lang="en">Set a rule such as 183 days in a country or 90 days in any 180, starting from templates that link to the official source. Each count shows the evidence behind it.</p>
+<p lang="zh">设置规则，比如一国 183 天、任意 180 天内 90 天。模板附有官方出处链接，每个数字背后的佐证都能查看。</p>
+</div>
+</article>
+</div>
+</section>
+<section class="leg" id="reports">
+<p class="code kicker"><span lang="en">04 · Reports</span><span lang="zh">04 · 报告</span></p>
+<h2 lang="en">Reports your finance team can use</h2>
+<h2 lang="zh">财务能直接用的报告</h2>
+<p lang="en">When it is time to file, the record is already there. Pick what to include and send it.</p>
+<p lang="zh">到了要交的时候，记录早就齐了。选好范围，直接发出去。</p>
+<div class="gallery solo">
+<article>
+<a class="shot" lang="en" href="assets/screens/en-export.webp" aria-label="Enlarge: Export page with report type, scope, format (PDF, CSV, Excel, ZIP) and report language"><img src="assets/screens/en-export.webp" alt="Export page with report type, scope, format (PDF, CSV, Excel, ZIP) and report language" width="880" height="1912" loading="lazy" /></a>
+<a class="shot" lang="zh" href="assets/screens/zh-export.webp" aria-label="放大查看：导出页面：报告类型、范围、格式（PDF、CSV、Excel、ZIP）和报告语言"><img src="assets/screens/zh-export.webp" alt="导出页面：报告类型、范围、格式（PDF、CSV、Excel、ZIP）和报告语言" width="880" height="1912" loading="lazy" /></a>
+<div>
+<h3><span lang="en">A trip, a month or a year</span><span lang="zh">一次行程、一个月或一年</span></h3>
+<p lang="en">Export a trip, expense or tax-day report as PDF, CSV or Excel, or as a ZIP with every original receipt. The report can be in English or Chinese, whatever language the app is in.</p>
+<p lang="zh">行程、报销或税务天数报告可以导出为 PDF、CSV 或 Excel，也可以导出带全部小票原件的 ZIP。报告语言可选中文或英文，不受应用语言限制。</p>
+</div>
+</article>
+</div>
+</section>
+<section class="leg" id="advanced">
+<p class="code kicker"><span lang="en">05 · Advanced tools</span><span lang="zh">05 · 高阶功能</span></p>
+<h2 lang="en">For people who travel a lot</h2>
+<h2 lang="zh">给经常出差的人</h2>
+<p lang="en">Recording trips, days and receipts covers most people. These tools take over when the trips and the paperwork pile up.</p>
+<p lang="zh">记录行程、每日所在地和小票，已经够大多数人用。行程和票据多起来的时候，这些工具能帮上忙。</p>
+<div class="tags">
+<article class="tag">
+<h3><span lang="en">Read as many as you have</span><span lang="zh">有多少读多少</span></h3>
+<p lang="en">Bring in a whole stack of receipts at once. Each file gets its own page to check, and they are saved together.</p>
+<p lang="zh">一次导入一整叠小票。每个文件单独一页供你核对，最后一起保存。</p>
+<ul lang="en"><li>Several photos or PDFs in one go</li><li>One page per file to review</li><li>No daily reading limit</li></ul>
+<ul lang="zh"><li>一次选多张照片或多个 PDF</li><li>每个文件一页，逐页核对</li><li>不限每天识别次数</li></ul>
+</article>
+<article class="tag">
+<h3><span lang="en">Hotel folio split</span><span lang="zh">酒店水单拆分</span></h3>
+<p lang="en">Turn a multi-night folio into nights and categories, balanced against the total.</p>
+<p lang="zh">把多晚的水单拆成每晚和各科目，并与总额平账。</p>
+<ul lang="en"><li>Room rate and taxes per night</li><li>Personal charges flagged</li><li>Mark or split any line</li></ul>
+<ul lang="zh"><li>每晚房费和税费</li><li>标出个人消费</li><li>任意一行可标记或拆分</li></ul>
+</article>
+<article class="tag">
+<h3><span lang="en">Day-count rules and alerts</span><span lang="zh">天数规则与提醒</span></h3>
+<p lang="en">Follow tax-residency and visa day limits with your own rules.</p>
+<p lang="zh">用自己的规则跟踪税务居民和签证的天数上限。</p>
+<ul lang="en"><li>Calendar year or rolling windows</li><li>Templates with official sources</li><li>A warning before the limit</li></ul>
+<ul lang="zh"><li>按自然年或滚动窗口</li><li>模板附官方出处</li><li>快到上限时提醒</li></ul>
+</article>
+<article class="tag">
+<h3><span lang="en">Report export</span><span lang="zh">导出报告</span></h3>
+<p lang="en">Send a finished report instead of a pile of screenshots.</p>
+<p lang="zh">发出去的是一份完整的报告，而不是一堆截图。</p>
+<ul lang="en"><li>PDF, CSV and Excel</li><li>ZIP with every original</li><li>Proof-of-presence packet</li></ul>
+<ul lang="zh"><li>PDF、CSV 和 Excel</li><li>带全部原件的 ZIP</li><li>在场佐证材料包</li></ul>
+</article>
+<article class="tag">
+<h3><span lang="en">Flight and hotel reminders</span><span lang="zh">航班和酒店提醒</span></h3>
+<p lang="en">Add an upcoming trip from a screenshot of the booking, and get reminded to check it again before you go.</p>
+<p lang="zh">用订单截图添加未来的行程，出发前提醒你再核对一次。</p>
+<ul lang="en"><li>Bookings read from a screenshot</li><li>Re-check reminders before departure</li><li>Check-in and check-out times</li></ul>
+<ul lang="zh"><li>从截图读出订单信息</li><li>出发前提醒核对</li><li>入住和退房时间</li></ul>
+</article>
+<article class="tag">
+<h3><span lang="en">iCloud sync</span><span lang="zh">iCloud 同步</span></h3>
+<p lang="en">Keep iPhone and iPad the same through your own iCloud. There is no server of ours in between.</p>
+<p lang="zh">通过你自己的 iCloud 让 iPhone 和 iPad 保持一致，中间没有我们的服务器。</p>
+<ul lang="en"><li>Trips, days, receipts and originals</li><li>Edits and deletions merge per record</li><li>Settings stay on each device</li></ul>
+<ul lang="zh"><li>行程、每日记录、小票和原件</li><li>修改和删除按记录合并</li><li>设置留在各自设备上</li></ul>
+</article>
+</div>
+</section>
+      </div>
+      <dialog aria-labelledby="image-title">
+        <div class="viewer">
+          <img id="large" alt="" />
+          <div class="controls">
+            <button type="button" id="previous"><span lang="en">Previous</span><span lang="zh">上一张</span></button>
+            <span id="image-title" aria-live="polite"></span>
+            <button type="button" id="next"><span lang="en">Next</span><span lang="zh">下一张</span></button>
+            <button type="button" id="close" autofocus><span lang="en">Close</span><span lang="zh">关闭</span></button>
+          </div>
+        </div>
+      </dialog>
+<section class="wrap more">
+<article>
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="3" /><circle cx="9" cy="11" r="2" /><path d="m21 16-5-5-8 9" /></svg>
+<h3><span lang="en">Past trips from your photos</span><span lang="zh">用照片补回过去的行程</span></h3>
+<p lang="en">The dates and places of photos already on your device fill in the trips you took before you had the app. Photos are read on the device and never uploaded.</p>
+<p lang="zh">手机里已有照片的日期和地点，可以补回装应用之前的行程。照片只在本机读取，不会上传。</p>
+</article>
+<article>
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="3" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg>
+<h3><span lang="en">App lock</span><span lang="zh">应用锁</span></h3>
+<p lang="en">Open WayLedger with Face ID or your passcode.</p>
+<p lang="zh">用面容 ID 或设备密码打开差旅小记。</p>
+</article>
+<article>
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4.5 4.5 0 0 1 0-9 6 6 0 0 1 11.6 1.5A3.8 3.8 0 0 1 18 18z" /><path d="M12 12v5m-2-2 2 2 2-2" /></svg>
+<h3><span lang="en">Backup and export</span><span lang="zh">备份与导出</span></h3>
+<p lang="en">Back up to your own iCloud automatically, or export everything as one ZIP that you keep wherever you like.</p>
+<p lang="zh">自动备份到你自己的 iCloud，或者把全部数据导出成一个 ZIP，想存哪里都行。</p>
+</article>
+</section>
+      </div>
+      <section id="privacy">
+        <div class="wrap split">
+          <div>
+            <p class="code kicker"><span lang="en">Privacy</span><span lang="zh">隐私保护</span></p>
+            <h2 lang="en">Where you have been<br />is your business.</h2>
+<h2 lang="zh">你去过哪里，<br />只有你知道。</h2>
+            <div class="stamp" aria-hidden="true"><span lang="en">No account<br />No ads<br />No tracking</span><span lang="zh">无需账号<br />没有广告<br />没有追踪</span></div>
+          </div>
+          <div>
+            <p lang="en">No account, ads, tracking or analytics. Your records are stored on your device, and in your own iCloud if you turn on backup or sync. WayLedger doesn’t collect any data, and we never receive your locations, trips or receipts. Location is approximate, at the level of a city, never a GPS trail.</p>
+<p lang="zh">无需注册，没有广告、追踪或统计分析。记录保存在你的设备上；开启备份或同步后，保存在你自己的 iCloud 里。差旅小记不收集任何数据，我们不会收到你的位置、行程或小票。定位是粗略的，只到城市一级，不记录 GPS 轨迹。</p>
+            <a class="link" href="privacy/"><span lang="en">Read the privacy policy</span><span lang="zh">阅读隐私政策</span> →</a>
+          </div>
+        </div>
+      </section>
+      <section id="support" class="wrap split">
+        <div>
+          <p class="code kicker"><span lang="en">Support</span><span lang="zh">使用支持</span></p>
+          <h2 lang="en">How can we help?</h2>
+<h2 lang="zh">需要帮助？</h2>
+          <a class="link" href="mailto:papilisle@gmail.com">papilisle@gmail.com ↗</a>
+        </div>
+        <div>
+          <p lang="en">For a bug report, include your app version, system version and steps to reproduce the issue. You can also use Send Feedback in the app’s Settings. GitHub issues are public. Please leave out personal details, locations and receipts.</p>
+<p lang="zh">反馈故障时，请附上应用版本、系统版本和重现步骤，也可以使用应用“设置”里的“发送反馈”。GitHub 上的问题会公开显示，请勿附上个人信息、位置或小票。</p>
+          <a class="link" href="https://github.com/papilisle/wayledger/issues"><span lang="en">View GitHub issues</span><span lang="zh">查看 GitHub 上的问题</span> ↗</a>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="#top"><img src="assets/wayledger.webp" width="32" height="32" alt="" /><span>WayLedger</span></a>
+      <div class="links">
+        <a href="privacy/"><span lang="en">Privacy policy</span><span lang="zh">隐私政策</span></a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"><span lang="en">Terms of use</span><span lang="zh">使用条款</span> ↗</a>
+        <a class="studio" lang="zh" href="/?lang=zh" aria-label="© 2026 Papilisle · 返回蝶屿工作室" title="返回蝶屿工作室"><img src="assets/butterfly.png" width="24" height="24" alt="" />© 2026 Papilisle</a>
+        <a class="studio" lang="en" href="/?lang=en" aria-label="© 2026 Papilisle · Back to Papilisle Studio" title="Back to Papilisle Studio"><img src="assets/butterfly.png" width="24" height="24" alt="" />© 2026 Papilisle</a>
+      </div>
+    </footer>
+  </body>
+</html>

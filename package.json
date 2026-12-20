@@ -1,0 +1,7 @@
+{
+  "name": "wayledger-site",
+  "private": true,
+  "scripts": {
+    "verify": "node --check docs/site.js && node --test"
+  }
+}
