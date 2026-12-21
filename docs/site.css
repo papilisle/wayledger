@@ -456,6 +456,23 @@ h3 {
   gap: 26px;
   margin-top: 36px;
 }
+@media (min-width: 640px) and (max-width: 979px) {
+  .tags {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .tag:last-child {
+    grid-column: span 2;
+  }
+}
+@media (min-width: 980px) {
+  .tags {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .tag:first-child,
+  .tag:last-child {
+    grid-column: span 2;
+  }
+}
 .tag {
   position: relative;
   padding: 26px 24px 24px 58px;
