@@ -24,7 +24,7 @@
       "code": "DL",
       "name": "Delta Air Lines",
       "site": "delta.com",
-      "url": "https://www.delta.com/"
+      "url": "https://www.delta.com/my-trips/search"
     },
     {
       "code": "UA",
@@ -153,13 +153,13 @@
       "code": "AF",
       "name": "Air France",
       "site": "airfrance.us",
-      "url": "https://wwws.airfrance.us/trip"
+      "url": "https://wwws.airfrance.us/trip/flight-details"
     },
     {
       "code": "KL",
       "name": "KLM",
       "site": "klm.com",
-      "url": "https://www.klm.com/trip"
+      "url": "https://www.klm.com/trip/flight-details"
     },
     {
       "code": "HV",
@@ -177,19 +177,19 @@
       "code": "U2",
       "name": "easyJet",
       "site": "easyjet.com",
-      "url": "https://www.easyjet.com/en/"
+      "url": "https://www.easyjet.com/en?accntmdl=2"
     },
     {
       "code": "EC",
       "name": "easyJet Europe",
       "site": "easyjet.com",
-      "url": "https://www.easyjet.com/en/"
+      "url": "https://www.easyjet.com/en?accntmdl=2"
     },
     {
       "code": "DS",
       "name": "easyJet Switzerland",
       "site": "easyjet.com",
-      "url": "https://www.easyjet.com/en/"
+      "url": "https://www.easyjet.com/en?accntmdl=2"
     },
     {
       "code": "TK",
@@ -272,7 +272,7 @@
       "code": "AS",
       "name": "Alaska Airlines",
       "site": "alaskaair.com",
-      "url": "https://www.alaskaair.com/trips"
+      "url": "https://reservations.alaskaair.com/reservation"
     },
     {
       "code": "HA",
@@ -639,7 +639,7 @@
       "code": "PR",
       "name": "Philippine Airlines",
       "site": "philippineairlines.com",
-      "url": "https://www.philippineairlines.com/us/en/home.html"
+      "url": "https://www.philippineairlines.com/us/en/manage-booking.html"
     },
     {
       "code": "FZ",
