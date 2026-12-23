@@ -311,7 +311,8 @@
     {
       "code": "DP",
       "name": "Pobeda",
-      "site": "flypobeda.ru"
+      "site": "flypobeda.ru",
+      "url": "https://www.flypobeda.ru/en/services/booking-management"
     },
     {
       "code": "QR",
@@ -423,7 +424,8 @@
     {
       "code": "NH",
       "name": "All Nippon Airways",
-      "site": "ana.co.jp"
+      "site": "ana.co.jp",
+      "url": "https://aswbe.ana.co.jp/webapps/servicing/booking-search?CONNECTION_KIND=LAX&LANG=en"
     },
     {
       "code": "MM",
@@ -446,7 +448,8 @@
     {
       "code": "AD",
       "name": "Azul",
-      "site": "voeazul.com.br"
+      "site": "voeazul.com.br",
+      "url": "https://www.voeazul.com.br/us/en/home/reservas"
     },
     {
       "code": "Y4",
@@ -457,7 +460,8 @@
     {
       "code": "VB",
       "name": "Viva",
-      "site": "vivaaerobus.com"
+      "site": "vivaaerobus.com",
+      "url": "https://www.vivaaerobus.com/en-us/"
     },
     {
       "code": "DY",
@@ -557,7 +561,8 @@
     {
       "code": "LS",
       "name": "Jet2.com",
-      "site": "jet2.com"
+      "site": "jet2.com",
+      "url": "https://www.jet2.com/en/login"
     },
     {
       "code": "ET",
@@ -568,12 +573,14 @@
     {
       "code": "G9",
       "name": "Air Arabia",
-      "site": "airarabia.com"
+      "site": "airarabia.com",
+      "url": "https://www.airarabia.com/en/manage/modify/modify-flight"
     },
     {
       "code": "G4",
       "name": "Allegiant Air",
-      "site": "allegiantair.com"
+      "site": "allegiantair.com",
+      "url": "https://www.allegiantair.com/manage-travel"
     },
     {
       "code": "A3",
@@ -590,22 +597,26 @@
     {
       "code": "TP",
       "name": "TAP Air Portugal",
-      "site": "flytap.com"
+      "site": "flytap.com",
+      "url": "https://www.flytap.com/en-us#special-anchor-my-travels"
     },
     {
       "code": "MH",
       "name": "Malaysia Airlines",
-      "site": "malaysiaairlines.com"
+      "site": "malaysiaairlines.com",
+      "url": "https://www.malaysiaairlines.com/us/en/home.html"
     },
     {
       "code": "FY",
       "name": "Firefly",
-      "site": "fireflyz.com.my"
+      "site": "fireflyz.com.my",
+      "url": "https://www.fireflyz.com.my/my/en/home.html"
     },
     {
       "code": "AZ",
       "name": "ITA Airways",
-      "site": "ita-airways.com"
+      "site": "ita-airways.com",
+      "url": "https://www.ita-airways.com/us/en/manage-my-bookings/manage/manage-my-bookings"
     },
     {
       "code": "NZ",
@@ -616,7 +627,8 @@
     {
       "code": "TG",
       "name": "Thai Airways",
-      "site": "thaiairways.com"
+      "site": "thaiairways.com",
+      "url": "https://www.thaiairways.com/en-us/"
     },
     {
       "code": "XQ",
@@ -626,7 +638,8 @@
     {
       "code": "PR",
       "name": "Philippine Airlines",
-      "site": "philippineairlines.com"
+      "site": "philippineairlines.com",
+      "url": "https://www.philippineairlines.com/us/en/home.html"
     },
     {
       "code": "FZ",
@@ -637,12 +650,14 @@
     {
       "code": "7C",
       "name": "Jeju Air",
-      "site": "jejuair.net"
+      "site": "jejuair.net",
+      "url": "https://www.jejuair.net/en/ibe/mypage/viewOnOffReservationList.do"
     },
     {
       "code": "BR",
       "name": "EVA Air",
-      "site": "evaair.com"
+      "site": "evaair.com",
+      "url": "https://booking.evaair.com/flyeva/eva/b2c/manage-your-trip/log_in.aspx?lang=en-us"
     },
     {
       "code": "S7",
@@ -652,7 +667,8 @@
     {
       "code": "UX",
       "name": "Air Europa",
-      "site": "aireuropa.com"
+      "site": "aireuropa.com",
+      "url": "https://www.aireuropa.com/us/en/mytrips"
     },
     {
       "code": "AY",
@@ -663,7 +679,8 @@
     {
       "code": "LO",
       "name": "LOT Polish Airlines",
-      "site": "lot.com"
+      "site": "lot.com",
+      "url": "https://www.lot.com/us/en"
     },
     {
       "code": "V7",
@@ -696,12 +713,14 @@
     {
       "code": "CI",
       "name": "China Airlines",
-      "site": "china-airlines.com"
+      "site": "china-airlines.com",
+      "url": "https://booking.china-airlines.com/ManageBookingPortal/BookingInquiry?lang=us-en&country=us&locale=en"
     },
     {
       "code": "AE",
       "name": "Mandarin Airlines",
-      "site": "mandarin-airlines.com"
+      "site": "mandarin-airlines.com",
+      "url": "https://www.mandarin-airlines.com/b2c/inboundquery?query=B"
     },
     {
       "code": "IT",
@@ -724,7 +743,8 @@
     {
       "code": "U6",
       "name": "Ural Airlines",
-      "site": "uralairlines.ru"
+      "site": "uralairlines.ru",
+      "url": "https://service.uralairlines.ru/search/"
     },
     {
       "code": "QS",
@@ -734,12 +754,14 @@
     {
       "code": "AH",
       "name": "Air Algérie",
-      "site": "airalgerie.dz"
+      "site": "airalgerie.dz",
+      "url": "https://airalgerie.dz/en/"
     },
     {
       "code": "SG",
       "name": "SpiceJet",
-      "site": "spicejet.com"
+      "site": "spicejet.com",
+      "url": "https://www.spicejet.com/"
     },
     {
       "code": "QP",
@@ -756,7 +778,8 @@
     {
       "code": "HY",
       "name": "Uzbekistan Airways",
-      "site": "uzairways.com"
+      "site": "uzairways.com",
+      "url": "https://www.uzairways.com/en/manage-booking"
     },
     {
       "code": "UT",
@@ -805,12 +828,14 @@
     {
       "code": "SY",
       "name": "Sun Country Airlines",
-      "site": "suncountry.com"
+      "site": "suncountry.com",
+      "url": "https://www.suncountry.com/?page=mytrips"
     },
     {
       "code": "PG",
       "name": "Bangkok Airways",
-      "site": "bangkokair.com"
+      "site": "bangkokair.com",
+      "url": "https://www.bangkokair.com/"
     },
     {
       "code": "N4",
@@ -825,22 +850,26 @@
     {
       "code": "WF",
       "name": "Widerøe",
-      "site": "wideroe.no"
+      "site": "wideroe.no",
+      "url": "https://www.wideroe.no/en/my-trips"
     },
     {
       "code": "RJ",
       "name": "Royal Jordanian",
-      "site": "rj.com"
+      "site": "rj.com",
+      "url": "https://www.rj.com/en"
     },
     {
       "code": "UL",
       "name": "SriLankan Airlines",
-      "site": "srilankan.com"
+      "site": "srilankan.com",
+      "url": "https://www.srilankan.com/en_uk/us"
     },
     {
       "code": "JX",
       "name": "STARLUX Airlines",
-      "site": "starlux-airlines.com"
+      "site": "starlux-airlines.com",
+      "url": "https://www.starlux-airlines.com/en-US/booking/manage-my-trip/manage-my-trip"
     }
   ]
 }
