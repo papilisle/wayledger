@@ -11,17 +11,20 @@
     {
       "code": "FR",
       "name": "Ryanair",
-      "site": "ryanair.com"
+      "site": "ryanair.com",
+      "url": "https://www.ryanair.com/gb/en/lp/check-in"
     },
     {
       "code": "RK",
       "name": "Ryanair UK",
-      "site": "ryanair.com"
+      "site": "ryanair.com",
+      "url": "https://www.ryanair.com/gb/en/lp/check-in"
     },
     {
       "code": "DL",
       "name": "Delta Air Lines",
-      "site": "delta.com"
+      "site": "delta.com",
+      "url": "https://www.delta.com/"
     },
     {
       "code": "UA",
@@ -38,7 +41,8 @@
     {
       "code": "CZ",
       "name": "China Southern Airlines",
-      "site": "csair.com"
+      "site": "csair.com",
+      "url": "https://oversea.csair.com/tka/us/en/my/order/"
     },
     {
       "code": "CA",
@@ -73,17 +77,20 @@
     {
       "code": "LH",
       "name": "Lufthansa",
-      "site": "lufthansa.com"
+      "site": "lufthansa.com",
+      "url": "https://www.lufthansa.com/us/en/my-bookings"
     },
     {
       "code": "LX",
       "name": "SWISS",
-      "site": "swiss.com"
+      "site": "swiss.com",
+      "url": "https://www.swiss.com/us/en/login"
     },
     {
       "code": "OS",
       "name": "Austrian Airlines",
-      "site": "austrian.com"
+      "site": "austrian.com",
+      "url": "https://www.austrian.com/us/en/login"
     },
     {
       "code": "SN",
@@ -116,7 +123,8 @@
     {
       "code": "BA",
       "name": "British Airways",
-      "site": "britishairways.com"
+      "site": "britishairways.com",
+      "url": "https://www.britishairways.com/travel/managebooking/public/en_us"
     },
     {
       "code": "IB",
@@ -168,17 +176,20 @@
     {
       "code": "U2",
       "name": "easyJet",
-      "site": "easyjet.com"
+      "site": "easyjet.com",
+      "url": "https://www.easyjet.com/en/"
     },
     {
       "code": "EC",
       "name": "easyJet Europe",
-      "site": "easyjet.com"
+      "site": "easyjet.com",
+      "url": "https://www.easyjet.com/en/"
     },
     {
       "code": "DS",
       "name": "easyJet Switzerland",
-      "site": "easyjet.com"
+      "site": "easyjet.com",
+      "url": "https://www.easyjet.com/en/"
     },
     {
       "code": "TK",
@@ -200,17 +211,20 @@
     {
       "code": "W6",
       "name": "Wizz Air",
-      "site": "wizzair.com"
+      "site": "wizzair.com",
+      "url": "https://www.wizzair.com/en-gb"
     },
     {
       "code": "W4",
       "name": "Wizz Air Malta",
-      "site": "wizzair.com"
+      "site": "wizzair.com",
+      "url": "https://www.wizzair.com/en-gb"
     },
     {
       "code": "W9",
       "name": "Wizz Air UK",
-      "site": "wizzair.com"
+      "site": "wizzair.com",
+      "url": "https://www.wizzair.com/en-gb"
     },
     {
       "code": "AI",
@@ -227,27 +241,32 @@
     {
       "code": "AK",
       "name": "AirAsia",
-      "site": "airasia.com"
+      "site": "airasia.com",
+      "url": "https://www.airasia.com/check-in/en/gb"
     },
     {
       "code": "D7",
       "name": "AirAsia X",
-      "site": "airasia.com"
+      "site": "airasia.com",
+      "url": "https://www.airasia.com/check-in/en/gb"
     },
     {
       "code": "FD",
       "name": "Thai AirAsia",
-      "site": "airasia.com"
+      "site": "airasia.com",
+      "url": "https://www.airasia.com/check-in/en/gb"
     },
     {
       "code": "QZ",
       "name": "Indonesia AirAsia",
-      "site": "airasia.com"
+      "site": "airasia.com",
+      "url": "https://www.airasia.com/check-in/en/gb"
     },
     {
       "code": "Z2",
       "name": "Philippines AirAsia",
-      "site": "airasia.com"
+      "site": "airasia.com",
+      "url": "https://www.airasia.com/check-in/en/gb"
     },
     {
       "code": "AS",
@@ -264,7 +283,8 @@
     {
       "code": "QF",
       "name": "Qantas",
-      "site": "qantas.com"
+      "site": "qantas.com",
+      "url": "https://www.qantas.com/en-au/manage-booking"
     },
     {
       "code": "JQ",
@@ -302,7 +322,8 @@
     {
       "code": "HU",
       "name": "Hainan Airlines",
-      "site": "hainanairlines.com"
+      "site": "hainanairlines.com",
+      "url": "https://www.hainanairlines.com/US/US/Bookings"
     },
     {
       "code": "GS",
