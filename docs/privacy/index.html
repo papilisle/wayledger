@@ -59,7 +59,7 @@
     <main class="wrap policy">
       <article lang="en" id="english">
 <h1>WayLedger Privacy Policy</h1>
-<p class="meta">Updated December 20, 2026 · Papilisle</p>
+<p class="meta">Updated December 23, 2026 · Papilisle</p>
 <p class="summary"><strong>WayLedger doesn’t collect any data.</strong> There is no account, advertising, tracking or analytics, and we run no server for the app. Your trips, locations and receipts are stored on your device, and in your own iCloud if you turn on iCloud sync. We never receive them.</p>
 <h2>Location</h2>
 <p>WayLedger’s main job is to note the city you are in each day. If you allow location access, it uses low-power approximate location. It does not request precise GPS positioning and does not record routes. With “Always” access it uses the system’s significant-change service, so iOS wakes the app only when the device has moved a long way, and nothing is recorded more often than once an hour. Stored coordinates are rounded to roughly one kilometre.</p>
@@ -73,6 +73,8 @@
 <p>If you turn on iCloud Sync, your records and receipt originals, and daily snapshots of them kept for 7 days so that you can undo a mistake, are stored in the app’s folder in <strong>your own iCloud account</strong>. Apple stores them under its privacy policy. We have no access to your iCloud. Turn it off at any time in the app’s Settings, and remove the stored files from iCloud storage settings.</p>
 <h2>Exchange rates</h2>
 <p>To estimate a foreign amount in your home currency, the app asks a public rate service, Frankfurter (api.frankfurter.dev), for the rate between two currencies on a given day. The request contains only the date and the currency codes. It never contains amounts, receipts or anything that identifies you. Like any web request, it reveals your IP address to that service.</p>
+<h2>Airline booking pages</h2>
+<p>Once a day the app fetches a list of airline booking-page links from this website (papilisle.com/wayledger/airline-links.json). The request carries nothing about your trips or you; like any web request, it reveals your IP address to the site’s host, GitHub Pages. When you tap “Confirm with airline” on a flight, the confirmation code is copied to the clipboard and the airline’s own website is opened, so the code can only ever reach that airline. For an airline without a link, a web search containing only the airline’s name is opened instead.</p>
 <h2>Maps and links</h2>
 <p>Maps in the app are drawn by Apple Maps, which loads map data for the area shown under Apple’s privacy policy. If you tap the search link on a flight or the map link on a hotel, that flight number or hotel name is opened in your browser or map app, and that service’s privacy policy applies.</p>
 <h2>Notifications</h2>
@@ -113,7 +115,7 @@
       </article>
       <article lang="zh" id="zh">
 <h1>差旅小记隐私政策</h1>
-<p class="meta">更新于 2026 年 12 月 20 日 · Papilisle 蝶屿</p>
+<p class="meta">更新于 2026 年 12 月 23 日 · Papilisle 蝶屿</p>
 <p class="summary"><strong>差旅小记不收集任何数据。</strong>无需注册账号，没有广告、追踪或统计分析，我们也没有为这个应用运行任何服务器。行程、位置和小票保存在你的设备上；开启 iCloud 同步后，保存在你自己的 iCloud 里。我们不会收到这些内容。</p>
 <h2>位置</h2>
 <p>差旅小记的主要功能是记下你每天所在的城市。如果你允许访问位置，它使用低功耗的粗略定位，不请求 GPS 精确定位，也不记录轨迹。选择“始终”时，它使用系统的“显著位置变化”服务：只有设备移动了较远距离，iOS 才会唤醒应用，而且每小时最多记录一次。保存的坐标会取整到约一公里。</p>
@@ -127,6 +129,8 @@
 <p>开启 iCloud 同步后，你的记录和小票原件，以及保留 7 天、用来撤回误操作的每日快照，会保存在<strong>你自己 iCloud 账户</strong>中属于本应用的文件夹里，由 Apple 按其隐私政策保存。我们无法访问你的 iCloud。你可以随时在应用的“设置”中关闭，并在 iCloud 储存空间设置中删除已保存的文件。</p>
 <h2>汇率</h2>
 <p>估算外币金额折合本币时，应用会向公开的汇率服务 Frankfurter（api.frankfurter.dev）查询某一天两种货币之间的汇率。请求中只有日期和币种代码，不含金额、小票或任何能识别你的信息。和所有网络请求一样，该服务能看到你的 IP 地址。</p>
+<h2>航空公司订单页</h2>
+<p>应用每天会从本网站（papilisle.com/wayledger/airline-links.json）取一次各航空公司订单查询页的链接表。请求中不含任何行程或个人信息；和所有网络请求一样，网站的托管方 GitHub Pages 能看到你的 IP 地址。点击机票上的“去航司确认”时，确认号会复制到剪贴板，打开的是航空公司自己的网站，确认号只可能交给这家航空公司。没有该航司链接时，改为打开只含航司名称的网络搜索。</p>
 <h2>地图和链接</h2>
 <p>应用内的地图由 Apple 地图绘制，Apple 会按其隐私政策加载所显示区域的地图数据。如果你点击航班的搜索链接或酒店的地图链接，航班号或酒店名称会在浏览器或地图应用中打开，适用该服务的隐私政策。</p>
 <h2>通知</h2>

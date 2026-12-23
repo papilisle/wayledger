@@ -1,0 +1,825 @@
+{
+  "format": 1,
+  "updated": "2026-12-23",
+  "airlines": [
+    {
+      "code": "AA",
+      "name": "American Airlines",
+      "site": "aa.com",
+      "url": "https://www.aa.com/reservation/view/find-your-reservation"
+    },
+    {
+      "code": "FR",
+      "name": "Ryanair",
+      "site": "ryanair.com"
+    },
+    {
+      "code": "RK",
+      "name": "Ryanair UK",
+      "site": "ryanair.com"
+    },
+    {
+      "code": "DL",
+      "name": "Delta Air Lines",
+      "site": "delta.com"
+    },
+    {
+      "code": "UA",
+      "name": "United Airlines",
+      "site": "united.com",
+      "url": "https://www.united.com/en/us/manageres/mytrips"
+    },
+    {
+      "code": "WN",
+      "name": "Southwest Airlines",
+      "site": "southwest.com",
+      "url": "https://www.southwest.com/air/manage-reservation/"
+    },
+    {
+      "code": "CZ",
+      "name": "China Southern Airlines",
+      "site": "csair.com"
+    },
+    {
+      "code": "CA",
+      "name": "Air China",
+      "site": "airchina.com.cn"
+    },
+    {
+      "code": "ZH",
+      "name": "Shenzhen Airlines",
+      "site": "shenzhenair.com"
+    },
+    {
+      "code": "SC",
+      "name": "Shandong Airlines",
+      "site": "sda.cn"
+    },
+    {
+      "code": "MU",
+      "name": "China Eastern Airlines",
+      "site": "ceair.com"
+    },
+    {
+      "code": "FM",
+      "name": "Shanghai Airlines",
+      "site": "ceair.com"
+    },
+    {
+      "code": "KN",
+      "name": "China United Airlines",
+      "site": "flycua.com"
+    },
+    {
+      "code": "LH",
+      "name": "Lufthansa",
+      "site": "lufthansa.com"
+    },
+    {
+      "code": "LX",
+      "name": "SWISS",
+      "site": "swiss.com"
+    },
+    {
+      "code": "OS",
+      "name": "Austrian Airlines",
+      "site": "austrian.com"
+    },
+    {
+      "code": "SN",
+      "name": "Brussels Airlines",
+      "site": "brusselsairlines.com"
+    },
+    {
+      "code": "EW",
+      "name": "Eurowings",
+      "site": "eurowings.com",
+      "url": "https://www.eurowings.com/en/my-trip/manage-booking/additional-services.html"
+    },
+    {
+      "code": "4Y",
+      "name": "Discover Airlines",
+      "site": "discover-airlines.com"
+    },
+    {
+      "code": "EN",
+      "name": "Air Dolomiti",
+      "site": "airdolomiti.eu",
+      "url": "https://www.airdolomiti.eu/manage-flight-booking"
+    },
+    {
+      "code": "6E",
+      "name": "IndiGo",
+      "site": "goindigo.in",
+      "url": "https://www.goindigo.in/edit-booking.html"
+    },
+    {
+      "code": "BA",
+      "name": "British Airways",
+      "site": "britishairways.com"
+    },
+    {
+      "code": "IB",
+      "name": "Iberia",
+      "site": "iberia.com",
+      "url": "https://www.iberia.com/us/manage-my-booking/"
+    },
+    {
+      "code": "I2",
+      "name": "Iberia Express",
+      "site": "iberiaexpress.com"
+    },
+    {
+      "code": "VY",
+      "name": "Vueling",
+      "site": "vueling.com",
+      "url": "https://tickets.vueling.com/manage/findBooking?culture=en-GB"
+    },
+    {
+      "code": "EI",
+      "name": "Aer Lingus",
+      "site": "aerlingus.com",
+      "url": "https://www.aerlingus.com/html/trip-mgmt.html"
+    },
+    {
+      "code": "AF",
+      "name": "Air France",
+      "site": "airfrance.us",
+      "url": "https://wwws.airfrance.us/trip"
+    },
+    {
+      "code": "KL",
+      "name": "KLM",
+      "site": "klm.com",
+      "url": "https://www.klm.com/trip"
+    },
+    {
+      "code": "HV",
+      "name": "Transavia",
+      "site": "transavia.com",
+      "url": "https://www.transavia.com/en-EU/my-transavia/account/logon/"
+    },
+    {
+      "code": "TO",
+      "name": "Transavia France",
+      "site": "transavia.com",
+      "url": "https://www.transavia.com/en-EU/my-transavia/account/logon/"
+    },
+    {
+      "code": "U2",
+      "name": "easyJet",
+      "site": "easyjet.com"
+    },
+    {
+      "code": "EC",
+      "name": "easyJet Europe",
+      "site": "easyjet.com"
+    },
+    {
+      "code": "DS",
+      "name": "easyJet Switzerland",
+      "site": "easyjet.com"
+    },
+    {
+      "code": "TK",
+      "name": "Turkish Airlines",
+      "site": "turkishairlines.com",
+      "url": "https://www.turkishairlines.com/en-us/flights/manage-booking/"
+    },
+    {
+      "code": "VF",
+      "name": "AJet",
+      "site": "ajet.com"
+    },
+    {
+      "code": "LA",
+      "name": "LATAM Airlines",
+      "site": "latamairlines.com",
+      "url": "https://www.latamairlines.com/us/en/my-trips"
+    },
+    {
+      "code": "W6",
+      "name": "Wizz Air",
+      "site": "wizzair.com"
+    },
+    {
+      "code": "W4",
+      "name": "Wizz Air Malta",
+      "site": "wizzair.com"
+    },
+    {
+      "code": "W9",
+      "name": "Wizz Air UK",
+      "site": "wizzair.com"
+    },
+    {
+      "code": "AI",
+      "name": "Air India",
+      "site": "airindia.com",
+      "url": "https://www.airindia.com/in/en/manage/booking.html"
+    },
+    {
+      "code": "IX",
+      "name": "Air India Express",
+      "site": "airindiaexpress.com",
+      "url": "https://www.airindiaexpress.com/manage-booking"
+    },
+    {
+      "code": "AK",
+      "name": "AirAsia",
+      "site": "airasia.com"
+    },
+    {
+      "code": "D7",
+      "name": "AirAsia X",
+      "site": "airasia.com"
+    },
+    {
+      "code": "FD",
+      "name": "Thai AirAsia",
+      "site": "airasia.com"
+    },
+    {
+      "code": "QZ",
+      "name": "Indonesia AirAsia",
+      "site": "airasia.com"
+    },
+    {
+      "code": "Z2",
+      "name": "Philippines AirAsia",
+      "site": "airasia.com"
+    },
+    {
+      "code": "AS",
+      "name": "Alaska Airlines",
+      "site": "alaskaair.com",
+      "url": "https://www.alaskaair.com/trips"
+    },
+    {
+      "code": "HA",
+      "name": "Hawaiian Airlines",
+      "site": "hawaiianairlines.com",
+      "url": "https://www.hawaiianairlines.com/reservation"
+    },
+    {
+      "code": "QF",
+      "name": "Qantas",
+      "site": "qantas.com"
+    },
+    {
+      "code": "JQ",
+      "name": "Jetstar",
+      "site": "jetstar.com",
+      "url": "https://booking.jetstar.com/mmb/"
+    },
+    {
+      "code": "EK",
+      "name": "Emirates",
+      "site": "emirates.com",
+      "url": "https://www.emirates.com/us/english/manage-booking/"
+    },
+    {
+      "code": "SU",
+      "name": "Aeroflot",
+      "site": "aeroflot.ru"
+    },
+    {
+      "code": "FV",
+      "name": "Rossiya Airlines",
+      "site": "rossiya-airlines.com"
+    },
+    {
+      "code": "DP",
+      "name": "Pobeda",
+      "site": "flypobeda.ru"
+    },
+    {
+      "code": "QR",
+      "name": "Qatar Airways",
+      "site": "qatarairways.com",
+      "url": "https://booking.qatarairways.com/nsp/views/retrievePnr.xhtml?selLang=en"
+    },
+    {
+      "code": "HU",
+      "name": "Hainan Airlines",
+      "site": "hainanairlines.com"
+    },
+    {
+      "code": "GS",
+      "name": "Tianjin Airlines",
+      "site": "tianjin-air.com"
+    },
+    {
+      "code": "JD",
+      "name": "Capital Airlines",
+      "site": "jdair.net"
+    },
+    {
+      "code": "8L",
+      "name": "Lucky Air",
+      "site": "luckyair.net"
+    },
+    {
+      "code": "PN",
+      "name": "West Air",
+      "site": "westair.cn"
+    },
+    {
+      "code": "AC",
+      "name": "Air Canada",
+      "site": "aircanada.com",
+      "url": "https://www.aircanada.com/home/us/en/aco/trips"
+    },
+    {
+      "code": "JL",
+      "name": "Japan Airlines",
+      "site": "jal.co.jp"
+    },
+    {
+      "code": "ZG",
+      "name": "ZIPAIR",
+      "site": "zipair.net",
+      "url": "https://www.zipair.net/en/flight/search"
+    },
+    {
+      "code": "PC",
+      "name": "Pegasus Airlines",
+      "site": "flypgs.com",
+      "url": "https://www.flypgs.com/en/manage-my-booking"
+    },
+    {
+      "code": "MF",
+      "name": "Xiamen Air",
+      "site": "xiamenair.com"
+    },
+    {
+      "code": "B6",
+      "name": "JetBlue",
+      "site": "jetblue.com",
+      "url": "https://www.jetblue.com/manage-trips"
+    },
+    {
+      "code": "SQ",
+      "name": "Singapore Airlines",
+      "site": "singaporeair.com",
+      "url": "https://www.singaporeair.com/en_UK/in/plan-travel/your-booking/managebooking/"
+    },
+    {
+      "code": "TR",
+      "name": "Scoot",
+      "site": "flyscoot.com",
+      "url": "https://manage.flyscoot.com/"
+    },
+    {
+      "code": "AV",
+      "name": "Avianca",
+      "site": "avianca.com",
+      "url": "https://www.avianca.com/en/my-booking/services/customize-your-trip"
+    },
+    {
+      "code": "SV",
+      "name": "Saudia",
+      "site": "saudia.com",
+      "url": "https://www.saudia.com/en-US/book-and-manage/manage/manage-booking"
+    },
+    {
+      "code": "F3",
+      "name": "flyadeal",
+      "site": "flyadeal.com"
+    },
+    {
+      "code": "CX",
+      "name": "Cathay Pacific",
+      "site": "cathaypacific.com",
+      "url": "https://www.cathaypacific.com/mb/#!/en_US/login"
+    },
+    {
+      "code": "UO",
+      "name": "HK Express",
+      "site": "hkexpress.com",
+      "url": "https://mybooking.hkexpress.com/en-HK/manage-my-booking/my-trips"
+    },
+    {
+      "code": "NH",
+      "name": "All Nippon Airways",
+      "site": "ana.co.jp"
+    },
+    {
+      "code": "MM",
+      "name": "Peach",
+      "site": "flypeach.com",
+      "url": "https://manage.flypeach.com/jp/manage/retrieve-booking"
+    },
+    {
+      "code": "G3",
+      "name": "GOL",
+      "site": "voegol.com.br",
+      "url": "https://b2c.voegol.com.br/minhas-viagens/encontrar-viagem"
+    },
+    {
+      "code": "F9",
+      "name": "Frontier Airlines",
+      "site": "flyfrontier.com",
+      "url": "https://www.flyfrontier.com/travel/my-trips/manage-trip/"
+    },
+    {
+      "code": "AD",
+      "name": "Azul",
+      "site": "voeazul.com.br"
+    },
+    {
+      "code": "Y4",
+      "name": "Volaris",
+      "site": "volaris.com",
+      "url": "https://www.volaris.com/mytrips"
+    },
+    {
+      "code": "VB",
+      "name": "Viva",
+      "site": "vivaaerobus.com"
+    },
+    {
+      "code": "DY",
+      "name": "Norwegian",
+      "site": "norwegian.com",
+      "url": "https://www.norwegian.com/us/my-travels/"
+    },
+    {
+      "code": "D8",
+      "name": "Norwegian Air Sweden",
+      "site": "norwegian.com",
+      "url": "https://www.norwegian.com/us/my-travels/"
+    },
+    {
+      "code": "VJ",
+      "name": "VietJet Air",
+      "site": "vietjetair.com",
+      "url": "https://www.vietjetair.com/en/my/search-booking"
+    },
+    {
+      "code": "AM",
+      "name": "Aeromexico",
+      "site": "aeromexico.com",
+      "url": "https://www.aeromexico.com/en-us/manage-your-booking"
+    },
+    {
+      "code": "5J",
+      "name": "Cebu Pacific",
+      "site": "cebupacificair.com"
+    },
+    {
+      "code": "GA",
+      "name": "Garuda Indonesia",
+      "site": "garuda-indonesia.com"
+    },
+    {
+      "code": "QG",
+      "name": "Citilink",
+      "site": "citilink.co.id"
+    },
+    {
+      "code": "KE",
+      "name": "Korean Air",
+      "site": "koreanair.com",
+      "url": "https://www.koreanair.com/reservation/search"
+    },
+    {
+      "code": "LJ",
+      "name": "Jin Air",
+      "site": "jinair.com"
+    },
+    {
+      "code": "VN",
+      "name": "Vietnam Airlines",
+      "site": "vietnamairlines.com",
+      "url": "https://www.vietnamairlines.com/us/en/buy-tickets-other-products/booking-and-manage-bookings/reservation-management"
+    },
+    {
+      "code": "EY",
+      "name": "Etihad Airways",
+      "site": "etihad.com",
+      "url": "https://www.etihad.com/en-us/manage"
+    },
+    {
+      "code": "SK",
+      "name": "SAS",
+      "site": "flysas.com",
+      "url": "https://www.flysas.com/us-en/managemybooking/"
+    },
+    {
+      "code": "VA",
+      "name": "Virgin Australia",
+      "site": "virginaustralia.com"
+    },
+    {
+      "code": "BY",
+      "name": "TUI Airways",
+      "site": "tui.co.uk",
+      "url": "https://www.tui.co.uk/destinations/your-account/managemybooking/login"
+    },
+    {
+      "code": "X3",
+      "name": "TUIfly",
+      "site": "tuifly.com",
+      "url": "https://www.tuifly.com/en/home/manage-my-booking"
+    },
+    {
+      "code": "TB",
+      "name": "TUI fly Belgium",
+      "site": "tuifly.be"
+    },
+    {
+      "code": "OR",
+      "name": "TUI fly Netherlands",
+      "site": "tui.nl"
+    },
+    {
+      "code": "LS",
+      "name": "Jet2.com",
+      "site": "jet2.com"
+    },
+    {
+      "code": "ET",
+      "name": "Ethiopian Airlines",
+      "site": "ethiopianairlines.com",
+      "url": "https://www.ethiopianairlines.com/us/book/manage/manage-booking"
+    },
+    {
+      "code": "G9",
+      "name": "Air Arabia",
+      "site": "airarabia.com"
+    },
+    {
+      "code": "G4",
+      "name": "Allegiant Air",
+      "site": "allegiantair.com"
+    },
+    {
+      "code": "A3",
+      "name": "Aegean Airlines",
+      "site": "aegeanair.com",
+      "url": "https://en.aegeanair.com/plan/my-booking/"
+    },
+    {
+      "code": "OA",
+      "name": "Olympic Air",
+      "site": "olympicair.com",
+      "url": "https://www.olympicair.com/en/travel-information/my-booking/"
+    },
+    {
+      "code": "TP",
+      "name": "TAP Air Portugal",
+      "site": "flytap.com"
+    },
+    {
+      "code": "MH",
+      "name": "Malaysia Airlines",
+      "site": "malaysiaairlines.com"
+    },
+    {
+      "code": "FY",
+      "name": "Firefly",
+      "site": "fireflyz.com.my"
+    },
+    {
+      "code": "AZ",
+      "name": "ITA Airways",
+      "site": "ita-airways.com"
+    },
+    {
+      "code": "NZ",
+      "name": "Air New Zealand",
+      "site": "airnewzealand.com",
+      "url": "https://www.airnewzealand.com/manage-bookings"
+    },
+    {
+      "code": "TG",
+      "name": "Thai Airways",
+      "site": "thaiairways.com"
+    },
+    {
+      "code": "XQ",
+      "name": "SunExpress",
+      "site": "sunexpress.com"
+    },
+    {
+      "code": "PR",
+      "name": "Philippine Airlines",
+      "site": "philippineairlines.com"
+    },
+    {
+      "code": "FZ",
+      "name": "flydubai",
+      "site": "flydubai.com",
+      "url": "https://www.flydubai.com/en/book-and-manage/view-or-change-booking/"
+    },
+    {
+      "code": "7C",
+      "name": "Jeju Air",
+      "site": "jejuair.net"
+    },
+    {
+      "code": "BR",
+      "name": "EVA Air",
+      "site": "evaair.com"
+    },
+    {
+      "code": "S7",
+      "name": "S7 Airlines",
+      "site": "s7.ru"
+    },
+    {
+      "code": "UX",
+      "name": "Air Europa",
+      "site": "aireuropa.com"
+    },
+    {
+      "code": "AY",
+      "name": "Finnair",
+      "site": "finnair.com",
+      "url": "https://www.finnair.com/us-en/manage"
+    },
+    {
+      "code": "LO",
+      "name": "LOT Polish Airlines",
+      "site": "lot.com"
+    },
+    {
+      "code": "V7",
+      "name": "Volotea",
+      "site": "volotea.com",
+      "url": "https://www.volotea.com/en/your-booking/"
+    },
+    {
+      "code": "MS",
+      "name": "EgyptAir",
+      "site": "egyptair.com",
+      "url": "https://www.egyptair.com/en/Book/Pages/my-reservations.aspx"
+    },
+    {
+      "code": "KC",
+      "name": "Air Astana",
+      "site": "airastana.com"
+    },
+    {
+      "code": "FS",
+      "name": "FlyArystan",
+      "site": "flyarystan.com"
+    },
+    {
+      "code": "DE",
+      "name": "Condor",
+      "site": "condor.com",
+      "url": "https://www.condor.com/en-us/my-trip/"
+    },
+    {
+      "code": "CI",
+      "name": "China Airlines",
+      "site": "china-airlines.com"
+    },
+    {
+      "code": "AE",
+      "name": "Mandarin Airlines",
+      "site": "mandarin-airlines.com"
+    },
+    {
+      "code": "IT",
+      "name": "Tigerair Taiwan",
+      "site": "tigerairtw.com",
+      "url": "https://manage.tigerairtw.com/en-US/search-order"
+    },
+    {
+      "code": "FA",
+      "name": "FlySafair",
+      "site": "flysafair.co.za",
+      "url": "https://www.flysafair.co.za/manage/"
+    },
+    {
+      "code": "BT",
+      "name": "airBaltic",
+      "site": "airbaltic.com",
+      "url": "https://www.airbaltic.com/en/manage-my-booking"
+    },
+    {
+      "code": "U6",
+      "name": "Ural Airlines",
+      "site": "uralairlines.ru"
+    },
+    {
+      "code": "QS",
+      "name": "Smartwings",
+      "site": "smartwings.com"
+    },
+    {
+      "code": "AH",
+      "name": "Air Algérie",
+      "site": "airalgerie.dz"
+    },
+    {
+      "code": "SG",
+      "name": "SpiceJet",
+      "site": "spicejet.com"
+    },
+    {
+      "code": "QP",
+      "name": "Akasa Air",
+      "site": "akasaair.com",
+      "url": "https://www.akasaair.com/manage-booking"
+    },
+    {
+      "code": "AT",
+      "name": "Royal Air Maroc",
+      "site": "royalairmaroc.com",
+      "url": "https://www.royalairmaroc.com/us-en/booking/manage-booking"
+    },
+    {
+      "code": "HY",
+      "name": "Uzbekistan Airways",
+      "site": "uzairways.com"
+    },
+    {
+      "code": "UT",
+      "name": "UTair",
+      "site": "utair.ru"
+    },
+    {
+      "code": "VS",
+      "name": "Virgin Atlantic",
+      "site": "virginatlantic.com",
+      "url": "https://www.virginatlantic.com/my-trips/search"
+    },
+    {
+      "code": "NT",
+      "name": "Binter Canarias",
+      "site": "bintercanarias.com",
+      "url": "https://www.bintercanarias.com/en/my-bookings"
+    },
+    {
+      "code": "WY",
+      "name": "Oman Air",
+      "site": "omanair.com",
+      "url": "https://www.omanair.com/en_us/manage-bookings"
+    },
+    {
+      "code": "KQ",
+      "name": "Kenya Airways",
+      "site": "kenya-airways.com"
+    },
+    {
+      "code": "FI",
+      "name": "Icelandair",
+      "site": "icelandair.com",
+      "url": "https://www.icelandair.com/support/pre-flight/manage-booking/"
+    },
+    {
+      "code": "GQ",
+      "name": "Sky Express",
+      "site": "skyexpress.com"
+    },
+    {
+      "code": "JU",
+      "name": "Air Serbia",
+      "site": "airserbia.com"
+    },
+    {
+      "code": "SY",
+      "name": "Sun Country Airlines",
+      "site": "suncountry.com"
+    },
+    {
+      "code": "PG",
+      "name": "Bangkok Airways",
+      "site": "bangkokair.com"
+    },
+    {
+      "code": "N4",
+      "name": "Nordwind Airlines",
+      "site": "nordwindairlines.ru"
+    },
+    {
+      "code": "J2",
+      "name": "Azerbaijan Airlines",
+      "site": "azal.az"
+    },
+    {
+      "code": "WF",
+      "name": "Widerøe",
+      "site": "wideroe.no"
+    },
+    {
+      "code": "RJ",
+      "name": "Royal Jordanian",
+      "site": "rj.com"
+    },
+    {
+      "code": "UL",
+      "name": "SriLankan Airlines",
+      "site": "srilankan.com"
+    },
+    {
+      "code": "JX",
+      "name": "STARLUX Airlines",
+      "site": "starlux-airlines.com"
+    }
+  ]
+}
