@@ -56,6 +56,22 @@ test("the policy states that no data is collected and names what leaves the devi
   }
 });
 
+test("both languages explain destination forecasts and state-level weather alerts", () => {
+  for (const text of [en, zh]) {
+    for (const host of ["api.met.no", "api.weather.gov", "mapservices.weather.noaa.gov"]) {
+      assert.ok(text.includes(host), host);
+    }
+  }
+  assert.match(en, /destination.*10 km/);
+  assert.match(zh, /目的地.*10 公里/);
+  assert.match(en, /state code.*current state/);
+  assert.match(zh, /州代码.*当前所在的州/);
+  assert.match(en, /on your device.*location and dates/);
+  assert.match(zh, /在本机.*地点和日期/);
+  assert.match(en, /no device coordinates, trip dates or user identifiers/);
+  assert.match(zh, /不含设备坐标、行程日期或用户标识/);
+});
+
 test("the policy lists the three Pro products with subscription terms", () => {
   for (const text of [en, zh]) {
     for (const price of ["US$0.99", "US$6.99", "US$19.99"]) assert.ok(text.includes(price), price);
