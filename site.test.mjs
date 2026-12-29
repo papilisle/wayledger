@@ -58,7 +58,7 @@ test("the policy states that no data is collected and names what leaves the devi
 
 test("the policy lists the three Pro products with subscription terms", () => {
   for (const text of [en, zh]) {
-    for (const price of ["US$0.99", "US$9.99", "US$19.99"]) assert.ok(text.includes(price), price);
+    for (const price of ["US$0.99", "US$6.99", "US$19.99"]) assert.ok(text.includes(price), price);
     assert.match(text, /stdeula/);
     assert.match(text, /24/);
     assert.match(text, /7/);
